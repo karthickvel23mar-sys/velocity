@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velocity Motors</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style"
+        onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </noscript>
+
+    <!-- jQuery -->
+    <link rel="preload" href="https://code.jquery.com/jquery-3.6.0.min.js" as="script">
+
+    <!-- Swiper -->
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" as="style"
+        onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    </noscript>
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" as="script">
+
+    <!-- Custom CSS -->
+    <link rel="preload" href="Css/style.css" as="style">
+    <link rel="stylesheet" href="Css/style.css" />
+</head>
+
+<body>
+    <!-- Skip Navigation Link -->
+    <a href="#main-content" class="skip-link" aria-label="Skip to main content">Skip to main content</a>
+
+    <header class="header" role="banner" aria-labelledby="site-title">
+        <div class="container nav-wrapper">
+            <div class="left-nav">
+                <!-- Logo -->
+                <div class="logo" id="site-title">
+                    <i class="fas fa-car-side" aria-hidden="true"></i>
+                    <span>VELOCITY</span>
+                </div>
+            </div>
+            <div class="right-nav">
+                <!-- Desktop Navigation -->
+                <nav class="nav-menu" role="navigation">
+                    <ul>
+                        <li><a href="#hero" class="nav-link active">Home</a></li>
+                        <li class="nav-item models-item">
+                            <a href="#models" class="nav-link">Models <i
+                                    class="fas fa-chevron-down accordion-icon"></i></a>
+
+                            <div class="mega-menu">
+                                <div class="mega-content container">
+
+                                    <div class="mega-grid">
+
+                                        <!-- Model 1 -->
+                                        <div class="mega-card">
+                                            <img src="./Assets/Thumb-1.jpg" alt="Velocity Sport" loading="lazy">
+                                            <h4><span class="model-title">Velocity Sport</span> <span
+                                                    class="badge orange">New</span></h4>
+                                            <p>High-performance sports car with cutting-edge aerodynamics</p>
+                                        </div>
+
+                                        <!-- Model 2 -->
+                                        <div class="mega-card">
+                                            <img src="./Assets/Thumb-2.jpg" alt="Velocity SUV" loading="lazy">
+                                            <h4><span class="model-title">Velocity SUV</span></h4>
+                                            <p>Luxury family vehicle with premium comfort and safety</p>
+                                        </div>
+
+                                        <!-- Model 3 -->
+                                        <div class="mega-card">
+                                            <img src="./Assets/Thumb-3.jpg" alt="Velocity E-Drive" loading="lazy">
+                                            <h4><span class="model-title">Velocity E-Drive</span> <span
+                                                    class="badge green">Electric</span></h4>
+                                            <p>Electric innovation with industry-leading range</p>
+                                        </div>
+
+                                        <!-- Model 4 -->
+                                        <div class="mega-card">
+                                            <img src="./Assets/Thumb-4.jpg" alt="Velocity Luxury Sedan" loading="lazy">
+                                            <h4><span class="model-title">Velocity Luxury Sedan</span></h4>
+                                            <p>Executive comfort with refined elegance and state-of-the-art technology
+                                            </p>
+                                        </div>
+
+                                        <!-- Model 5 -->
+                                        <div class="mega-card">
+                                            <img src="./Assets/Thumb-5.jpg" alt="Velocity GT Coupe" loading="lazy">
+                                            <h4><span class="model-title">Velocity GT Coupe</span> <span
+                                                    class="badge orange">Limited</span></h4>
+                                            <p>Limited edition performance masterpiece</p>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </li>
+                        <li><a href="#technology" class="nav-link">Technology</a></li>
+                        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                        <li><a href="#contact" class="btn btn-primary desktop-btn">Test Drive</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Hamburger -->
+                <button class="hamburger" type="button" aria-label="Toggle navigation" aria-controls="mobileMenu"
+                    aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <nav id="mobileMenu" class="mobile-menu" aria-label="Mobile navigation">
+            <ul>
+                <li><a href="#hero" class="mobile-link">Home</a></li>
+                <li class="mobile-models-item">
+                    <button class="mobile-link accordion-toggle" aria-expanded="false">
+                        Models <i class="fas fa-chevron-down accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <!-- Model 1 -->
+                        <a href="#models" class="accordion-item model-link">
+                            <img src="./Assets/Thumb-1.jpg" alt="Velocity Sport" class="accordion-thumb" loading="lazy">
+                            <div class="accordion-text">
+                                <h5>Velocity Sport</h5>
+                                <p>High-performance sports car with cutting-edge aerodynamics</p>
+                            </div>
+                            <span class="badge orange">New</span>
+                        </a>
+                        <!-- Model 2 -->
+                        <a href="#models" class="accordion-item model-link">
+                            <img src="./Assets/Thumb-2.jpg" alt="Velocity SUV" class="accordion-thumb" loading="lazy">
+                            <div class="accordion-text">
+                                <h5>Velocity SUV</h5>
+                                <p>Luxury family vehicle with premium comfort and safety</p>
+                            </div>
+                        </a>
+                        <!-- Model 3 -->
+                        <a href="#models" class="accordion-item model-link">
+                            <img src="./Assets/Thumb-3.jpg" alt="Velocity E-Drive" class="accordion-thumb"
+                                loading="lazy">
+                            <div class="accordion-text">
+                                <h5>Velocity E-Drive</h5>
+                                <p>Electric innovation with industry-leading range</p>
+                            </div>
+                            <span class="badge green">Electric</span>
+                        </a>
+                        <!-- Model 4 -->
+                        <a href="#models" class="accordion-item model-link">
+                            <img src="./Assets/Thumb-4.jpg" alt="Velocity Luxury Sedan" class="accordion-thumb"
+                                loading="lazy">
+                            <div class="accordion-text">
+                                <h5>Velocity Luxury Sedan</h5>
+                                <p>Executive comfort with refined elegance and state-of-the-art technology</p>
+                            </div>
+                        </a>
+                        <!-- Model 5 -->
+                        <a href="#models" class="accordion-item model-link">
+                            <img src="./Assets/Thumb-5.jpg" alt="Velocity GT Coupe" class="accordion-thumb"
+                                loading="lazy">
+                            <div class="accordion-text">
+                                <h5>Velocity GT Coupe</h5>
+                                <p>Limited edition</p>
+                            </div>
+                            <span class="badge orange">Limited</span>
+                        </a>
+                    </div>
+                </li>
+                <li><a href="#technology" class="mobile-link">Technology</a></li>
+                <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+                <li><a href="#contact" class="mobile-link">Contact</a></li>
+                <li><a href="#contact" class="btn btn-primary mobile-link mobile-test-drive">Test Drive</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="hero" class="hero-section" aria-labelledby="hero-title">
+
+            <div class="swiper heroSwiper">
+                <div class="swiper-wrapper">
+
+                    <!-- Hero Slide 1 -->
+                    <div class="swiper-slide hero-slide slide-1">
+                        <div class="hero-overlay"></div>
+                        <div class="container hero-content">
+                            <h1 id="hero-title">The Future of Driving</h1>
+                            <p>Experience unmatched performance and luxury</p>
+                            <div class="hero-buttons">
+                                <a href="#" class="btn btn-primary">Learn More</a>
+                                <a href="#" class="btn btn-outline">Reserve Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hero Slide 2 -->
+                    <div class="swiper-slide hero-slide slide-2">
+                        <div class="hero-overlay"></div>
+                        <div class="container hero-content">
+                            <h1>Velocity GT-R</h1>
+                            <p>Power meets precision in every curve</p>
+                            <div class="hero-buttons">
+                                <a href="#" class="btn btn-primary">Explore</a>
+                                <a href="#" class="btn btn-outline">Configure</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hero Slide 3 -->
+                    <div class="swiper-slide hero-slide slide-3">
+                        <div class="hero-overlay"></div>
+                        <div class="container hero-content">
+                            <h1>Electric Revolution</h1>
+                            <p>Zero emissions, infinite possibilities</p>
+                            <div class="hero-buttons">
+                                <a href="#" class="btn btn-primary">Discover</a>
+                                <a href="#" class="btn btn-outline">Reserve</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+
+            </div>
+        </section>
+        <section id="models" class="models-section section">
+            <div class="container">
+
+                <div class="section-header">
+                    <h2>Our Models</h2>
+                    <p>Discover the perfect vehicle for your lifestyle</p>
+                </div>
+
+                <div class="models-grid">
+
+                    <!-- Model Card 1 -->
+                    <div class="model-card">
+                        <div class="card-img">
+                            <img src="./Assets/Thumb-1.jpg" alt="Velocity Sport" loading="lazy">
+                            <span class="badge orange">New</span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Velocity Sport</h3>
+                            <p>High-performance sports car with cutting-edge aerodynamics and powerful V8 engine.</p>
+
+                            <div class="specs">
+                                <span><i class="fas fa-tachometer-alt"></i> 0-60 in 3.2s</span>
+                                <span><i class="fas fa-bolt"></i> 650 HP</span>
+                            </div>
+
+                            <a href="#" class="details-link">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Model Card 2 -->
+                    <div class="model-card">
+                        <div class="card-img">
+                            <img src="./Assets/Thumb-2.jpg" alt="Velocity SUV" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <h3>Velocity SUV</h3>
+                            <p>Luxury meets versatility in our premium SUV with advanced safety features.</p>
+
+                            <div class="specs">
+                                <span><i class="fas fa-users"></i> 7 Seats</span>
+                                <span><i class="fas fa-road"></i> AWD</span>
+                            </div>
+
+                            <a href="#" class="details-link">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Model Card 3 -->
+                    <div class="model-card">
+                        <div class="card-img">
+                            <img src="./Assets/Thumb-3.jpg" alt="Velocity E-Drive" loading="lazy">
+                            <span class="badge green">Electric</span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Velocity E-Drive</h3>
+                            <p>Our flagship electric vehicle with industry-leading range and instant acceleration.</p>
+
+                            <div class="specs">
+                                <span><i class="fas fa-charging-station"></i> 450 miles</span>
+                                <span><i class="fas fa-leaf"></i> Zero Emissions</span>
+                            </div>
+
+                            <a href="#" class="details-link">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Model Card 4 -->
+                    <div class="model-card">
+                        <div class="card-img">
+                            <img src="./Assets/Thumb-4.jpg" alt="Velocity Luxury Sedan" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <h3>Velocity Luxury Sedan</h3>
+                            <p>Executive comfort with refined elegance and state-of-the-art technology.</p>
+
+                            <div class="specs">
+                                <span><i class="fas fa-couch"></i> Premium Interior</span>
+                                <span><i class="fas fa-shield-alt"></i> 5-Star Safety</span>
+                            </div>
+
+                            <a href="#" class="details-link">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Model Card 5 -->
+                    <div class="model-card">
+                        <div class="card-img">
+                            <img src="./Assets/Thumb-5.jpg" alt="Velocity GT Coupe" loading="lazy">
+                            <span class="badge orange">Limited</span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Velocity GT Coupe</h3>
+                            <p>Sleek design meets raw power in this limited edition performance coupe.</p>
+
+                            <div class="specs">
+                                <span><i class="fas fa-tachometer-alt"></i> 0-60 in 2.9s</span>
+                                <span><i class="fas fa-bolt"></i> 720 HP</span>
+                            </div>
+
+                            <a href="#" class="details-link">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section id="technology" class="video-section">
+
+            <!-- Background Video -->
+            <video autoplay muted loop playsinline class="bg-video" loading="lazy" preload="metadata">
+                <source src="./Assets/Background-vid.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+            <!-- Dark Overlay -->
+            <div class="video-overlay"></div>
+
+            <!-- Content -->
+            <div class="container video-content">
+                <h2>Engineered for Excellence</h2>
+                <p>
+                    Every Velocity vehicle is crafted with precision, combining innovative
+                    technology with timeless design. Our state-of-the-art manufacturing
+                    process ensures the highest quality standards.
+                </p>
+                <a href="#" class="btn btn-light">Discover Our Technology</a>
+            </div>
+
+        </section>
+        <section id="gallery" class="gallery-section section">
+            <div class="container">
+
+                <div class="section-header">
+                    <h2>Gallery</h2>
+                    <p>Explore our collection</p>
+                </div>
+
+                <div class="swiper gallerySwiper">
+                    <div class="swiper-wrapper">
+
+                        <!-- Gallery Item 1 -->
+                        <div class="swiper-slide gallery-item">
+                            <img src="./Assets/Thumb-1.jpg" alt="Performance" loading="lazy">
+                            <div class="gallery-overlay">
+                                <h4>Performance</h4>
+                                <p>Unleash raw power on every drive</p>
+                            </div>
+                        </div>
+
+                        <!-- Gallery Item 2 -->
+                        <div class="swiper-slide gallery-item">
+                            <img src="./Assets/Thumb-2.jpg" alt="Luxury" loading="lazy">
+                            <div class="gallery-overlay">
+                                <h4>Luxury</h4>
+                                <p>Experience premium comfort</p>
+                            </div>
+                        </div>
+
+                        <!-- Gallery Item 3 -->
+                        <div class="swiper-slide gallery-item">
+                            <img src="./Assets/Thumb-3.jpg" alt="Innovation" loading="lazy">
+                            <div class="gallery-overlay">
+                                <h4>Innovation</h4>
+                                <p>Cutting-edge technology</p>
+                            </div>
+                        </div>
+
+                        <!-- Gallery Item 4 -->
+                        <div class="swiper-slide gallery-item">
+                            <img src="./Assets/Thumb-4.jpg" alt="Design" loading="lazy">
+                            <div class="gallery-overlay">
+                                <h4>Design</h4>
+                                <p>Timeless elegance meets modern style</p>
+                            </div>
+                        </div>
+
+                        <!-- Gallery Item 5 -->
+                        <div class="swiper-slide gallery-item">
+                            <img src="./Assets/Thumb-5.jpg" alt="Adventure" loading="lazy">
+                            <div class="gallery-overlay">
+                                <h4>Adventure</h4>
+                                <p>Built for every journey</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="swiper-pagination"></div>
+                </div>
+
+            </div>
+        </section>
+        <section id="contact" class="contact-section section">
+            <div class="container">
+
+                <div class="contact-wrapper">
+
+                    <!-- Form Section Left Info Column -->
+                    <div class="contact-info">
+                        <div class="section-header">
+                            <h2>Schedule Your Test Drive</h2>
+                            <p>Experience the thrill of driving a Velocity vehicle. Fill out the form and our team will
+                                contact you shortly to confirm your appointment.</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-location-dot" aria-hidden="true"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Visit Our Showroom</h4>
+                                <p>
+                                    123 Motor Avenue<br>
+                                    Detroit, MI 48201<br>
+                                    United States
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-phone" aria-hidden="true"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Call Us</h4>
+                                <p>
+                                    Sales: +1 (555) 123-4567<br>
+                                    Service: +1 (555) 123-4568<br>
+                                    Mon–Sat: 9AM – 8PM
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Email Us</h4>
+                                <p>
+                                    info@velocitymotors.com<br>
+                                    sales@velocitymotors.com<br>
+                                    We reply within 24 hours
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-clock" aria-hidden="true"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Business Hours</h4>
+                                <p>
+                                    Monday – Friday: 9:00 AM – 8:00 PM<br>
+                                    Saturday: 10:00 AM – 6:00 PM<br>
+                                    Sunday: Closed
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <form id="contactForm" novalidate>
+
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" required aria-required="true"
+                                aria-describedby="fullName-error" aria-invalid="false">
+                            <small class="error-message" id="fullName-error"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" required aria-required="true" aria-describedby="email-error"
+                                aria-invalid="false">
+                            <small class="error-message" id="email-error"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" required aria-required="true" aria-describedby="phone-error"
+                                aria-invalid="false">
+                            <small class="error-message" id="phone-error"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="model">Preferred Model *</label>
+                            <select id="model" required aria-required="true" aria-describedby="model-error"
+                                aria-invalid="false">
+                                <option value="">Select Model</option>
+                                <option>Velocity Sport</option>
+                                <option>Velocity SUV</option>
+                                <option>Velocity E-Drive</option>
+                                <option>Velocity Luxury Sedan</option>
+                                <option>Velocity GT Coupe</option>
+                            </select>
+                            <small class="error-message" id="model-error"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Preferred Date *</label>
+                            <input type="date" id="date" required aria-required="true" aria-describedby="date-error"
+                                aria-invalid="false">
+                            <small class="error-message" id="date-error"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="comments">Additional Comments</label>
+                            <textarea id="comments" rows="3"></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="terms" required aria-describedby="terms-error">
+                            <label for="terms">I agree to the terms and conditions *</label>
+                            <small class="error-message" id="terms-error"></small>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            Submit Request
+                        </button>
+
+                        <div class="form-success" aria-live="polite">
+                            <div class="success-icon"><i class="fas fa-check" aria-hidden="true"></i></div>
+                            <div class="success-text">
+                                <h2>Thank You!</h2><br>
+                                Your test drive request has been submitted successfully.<br>
+                                We'll contact you soon.
+                            </div>
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+
+        <div class="container footer-top">
+
+            <!-- Footer Column 1: Brand -->
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <i class="fas fa-car-side" aria-hidden="true"></i>
+                    <span>VELOCITY</span>
+                </div>
+                <p>
+                    Redefining performance and luxury in automotive industry since 2010.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                    <a href="#"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                    <a href="#"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    <a href="#"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <!-- Footer Column 2: Models -->
+            <div class="footer-col">
+                <h4>Models</h4>
+                <ul>
+                    <li><a href="#">Velocity Sport</a></li>
+                    <li><a href="#">Velocity SUV</a></li>
+                    <li><a href="#">Velocity E-Drive</a></li>
+                    <li><a href="#">Velocity Luxury Sedan</a></li>
+                    <li><a href="#">Velocity GT Coupe</a></li>
+                </ul>
+            </div>
+
+            <!-- Footer Column 3: Company -->
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                </ul>
+            </div>
+
+            <!-- Footer Column 4: Support -->
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Find a Dealer</a></li>
+                    <li><a href="#">Owner's Manual</a></li>
+                    <li><a href="#">Warranty</a></li>
+                </ul>
+            </div>
+
+            <!-- Footer Column 5: Newsletter -->
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get updates on new models and offers.</p>
+                <div class="newsletter">
+                    <input type="email" placeholder="Your email">
+                    <button><i class="fas fa-paper-plane" aria-hidden="true"></i></button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer Bottom Bar -->
+        <div class="footer-bottom">
+            <div class="container footer-bottom-wrapper">
+                <p>© 2026 Velocity Motors. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Scripts -->
+    <link rel="preload" href="https://code.jquery.com/jquery-3.6.0.min.js" as="script">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="Js/script.js"></script>
+</body>
+
+</html>
